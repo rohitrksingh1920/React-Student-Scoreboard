@@ -1,16 +1,13 @@
-# 🎓 Student Scoreboard — Lab Assignment 3
-
-> **Course:** Web Dev II (Advanced JS & React)
-> **Unit:** Unit-3 | **Marks:** 2.5 | **Mode:** 100% In-Class (Lab Practicals)
+#  Student Scoreboard — Lab Assignment 3
 
 A React application that displays and manages student scores using a component-based architecture. Built with Vite, functional components, `useState`, props, error boundaries, and pure CSS — no Tailwind.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
-StudentScoreboard/
+my-student-scoreboard-app/
 │
 ├── index.html                  # HTML entry point (Vite root)
 ├── vite.config.js              # Vite + React plugin config
@@ -33,7 +30,7 @@ StudentScoreboard/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -67,7 +64,7 @@ npm run preview
 
 ---
 
-## 🧩 Component Breakdown
+##  Component Breakdown
 
 ### `App.jsx`
 The **root component** and single source of truth.
@@ -160,7 +157,7 @@ Wraps: `Header`, `StatsBar`, `StudentTable`, `AddStudentForm`
 
 ---
 
-## ✅ Validation Rules
+##  Validation Rules
 
 ### Add Student Form
 
@@ -180,7 +177,7 @@ Wraps: `Header`, `StatsBar`, `StudentTable`, `AddStudentForm`
 
 ---
 
-## 🎨 Styling Notes
+##  Styling Notes
 
 All styles live in `src/App.css` — **pure CSS, no Tailwind**.
 
@@ -198,7 +195,7 @@ All styles live in `src/App.css` — **pure CSS, no Tailwind**.
 
 ---
 
-## 📦 Dependencies
+##  Dependencies
 
 | Package | Version | Purpose |
 |---|---|---|
@@ -209,7 +206,7 @@ All styles live in `src/App.css` — **pure CSS, no Tailwind**.
 
 ---
 
-## 📋 Assignment Checklist
+##  Assignment Checklist
 
 - [x] React app created using Vite
 - [x] Functional components only
@@ -232,12 +229,6 @@ All styles live in `src/App.css` — **pure CSS, no Tailwind**.
 - [x] Full input validation with error messages
 - [x] Responsive for all screen sizes
 
----
 
-## 🔗 Reference
-
-Assignment hosted at: [https://reacttask1krmu.netlify.app/](https://reacttask1krmu.netlify.app/)
-
----
-
-*Lab Assignment 3 · Web Dev II · React Student Scoreboard*
+*· React Student Scoreboard*
+## Made By ROHIT.
